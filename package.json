@@ -1,0 +1,16 @@
+{
+  "name": "guitarsense-android",
+  "version": "1.1.0",
+  "description": "GuitarSense Android App v2 with Offline Saved Songs Library",
+  "scripts": {
+    "prepare:android": "npx cap add android && node scripts/patch-android.js && npx cap sync android",
+    "sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}

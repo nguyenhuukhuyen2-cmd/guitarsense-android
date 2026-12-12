@@ -1,0 +1,8 @@
+{
+  "appId": "com.guitarsense.studio",
+  "appName": "GuitarSense",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}
